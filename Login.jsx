@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { userLogin, userRegister } from "../frontend/src/services/allApi";
+import { userLogin, userRegister } from "./src/services/allApi";
 
 export default function Login({ onLoginSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
